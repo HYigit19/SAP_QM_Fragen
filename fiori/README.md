@@ -11,10 +11,11 @@ Angelegt, als lokale Objekte:
 - Technischer Katalog `ZQM_ASK_TC` mit der URL-App `InspectionLot-askQuestions`, Ziel `/sap/bc/zqm_ask/`, Kachel „QM Fragen“ mit Untertitel „Fragen in normaler Sprache“.
 - Business-Katalog `ZQM_ASK_BC` mit dem Verweis auf diese Kachel.
 
+Der Dienst `/sap/bc/zqm_ask` ist seit dem 30.12.2026 angelegt und aktiv; über die Transaktion ist die Anwendung getestet.
+
 Noch offen:
 
-- Der Dienst `/sap/bc/zqm_ask` ist im Testsystem noch nicht angelegt. Bis dahin zeigt die Kachel ins Leere.
-- Die Rolle, über die Benutzer den Katalog sehen (PFCG). Dem Testbenutzer fehlt die Berechtigung für PFCG.
+- Die Rolle, über die Benutzer den Katalog sehen (PFCG). Dem Testbenutzer fehlt die Berechtigung für PFCG. Die Kachel selbst ist deshalb noch nicht im Launchpad geöffnet worden.
 
 ## 1. Technischer Katalog
 

@@ -42,7 +42,7 @@ Einrichten:
    - **Im SAP GUI:** Transaktion `ZQM_ASK` starten. Die Seite erscheint im SAP-GUI-Fenster, ohne weitere Anmeldung.
    - **Im Browser:** `http(s)://<SAP-Host>:<Port>/sap/bc/zqm_ask/?sap-client=<Mandant>` öffnen und mit SAP-Benutzer und Kennwort anmelden.
 
-**Stand:** Diese eigenständige Fassung ist im Testsystem (S4H, Mandant 500) noch nicht eingespielt. Dort läuft QM Fragen weiter in der früheren Fassung als Teil des Dashboards-Dienstes `/sap/bc/zqm_dash`; mit ihr wurden vier Beispielfragen gegen unabhängige SQL-Abfragen verglichen. Die eigenständige Fassung hier ist gegen Beispieldaten getestet (`web/werkzeuge/demo-server.mjs`), die Sprachregeln bestehen die Testfragen in `web/werkzeuge/sprachtest.mjs`, der ABAP-Teil ist mit abaplint geprüft.
+**Stand:** Am 30.12.2026 im Testsystem (S4H, Mandant 500) eingespielt und über die Transaktion `ZQM_ASK` im SAP GUI getestet, über den eigenen Dienst `/sap/bc/zqm_ask`: „Wie viele Prüflose gab es dieses Jahr?“ und „Rückweisequote“ liefern dieselben Zahlen wie in der früheren Fassung, die gegen unabhängige SQL-Abfragen verglichen wurde; die Übergabe „In QM Dashboards öffnen“ funktioniert. Die Sprachregeln bestehen die Testfragen in `web/werkzeuge/sprachtest.mjs`. Nicht getestet: die Anmeldung im Browser mit Kennwort und Benutzer mit weniger Berechtigungen.
 
 Sicherheit: Der Dienst liest nur. Er lässt nur die Tabellen zu, die diese Anwendung auswertet (QALS, QAVE, QAMR, QAMV, QMEL, QMFE, QMSM, TQ80, PLKO, PLMK, MAPL, QPMK, LFA1), prüft je Tabelle die Anzeigeberechtigung (wie SE16), prüft jeden Tabellen- und Feldnamen gegen das Dictionary und begrenzt das Ergebnis auf höchstens 5.000 Zeilen.
 
